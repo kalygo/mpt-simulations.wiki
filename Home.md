@@ -1,8 +1,47 @@
-**Sample rest service url - **
+**Rest API endpoint -**
 ```
-localhost:8080/mpt/analysis
+/mpt/api/v1/analysis
 ```
-**Sample request - **
+
+**Content-Type -**
+```
+application/json
+```
+
+**Accepts -**
+```
+application/json
+```
+
+**Rest API request specification -**
+```
+PortfolioAnalysisRequest{
+ inflationRate	number($double)
+ intialAmount	number($double)
+ numberOfSimulations	integer($int32)
+ numberOfyears	integer($int32)
+ portfolios	[PortfolioVariables{
+                        meanReturnRate	number($double)
+                        name	string
+                        standardDeviation	number($double)
+                }]
+}
+```
+**Rest API response specification -**
+```
+[PortfolioAnalysisResult{
+ bestCase	number($double)
+ median	number($double)
+ portfolioName	string
+ worstCase	number($double)
+}]
+```
+**Sample rest service url -**
+```
+localhost:8080/mpt/api/analysis
+
+```
+**Sample request -**
 ```
 {
 "portfolios":[
@@ -16,7 +55,7 @@ localhost:8080/mpt/analysis
 }
 ```
 
-**Sample response - **
+**Sample response -**
 ```    
 [
     {
