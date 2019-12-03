@@ -1,5 +1,6 @@
 **Build the application -**
-Go to the project root directory and run
+Download the project repo and go to the project root directory.
+Run the below command
 ```
  ./mvnw clean package
 ```
