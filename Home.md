@@ -38,7 +38,7 @@ PortfolioAnalysisRequest{
 ```
 **Sample rest service url -**
 ```
-localhost:8080/mpt/api/analysis
+localhost:8080/mpt/api/v1/analysis
 
 ```
 **Sample request -**
