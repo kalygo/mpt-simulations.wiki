@@ -1,3 +1,5 @@
+**Swagger documentation at** - http://localhost:8080/mpt/swagger-ui.html#/mpt-rest-controller
+
 **Rest API endpoint -**
 ```
 /mpt/api/v1/analysis
